@@ -7,6 +7,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+# Every quantity in grams, weighed for one 350 ml glass: the 4:60 matcha
+# slurry is strong enough to layer over 180g of milk without turning thin.
 ENTRY = (
     "Iced Matcha Latte (1 glass): 4g ceremonial matcha, 60g water at 80°C, "
     "180g cold milk, 10g honey, 120g ice. 1) Sift matcha into a bowl, add water, "
